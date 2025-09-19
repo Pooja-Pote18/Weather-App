@@ -17,8 +17,4 @@ A simple desktop Weather App built with **Python Tkinter** that fetches current 
 - Requests
 - Pillow (for optional image support)
 
-## 📦 Installation
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/your-username/weather-app.git
-   cd weather-app
+
